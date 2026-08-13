@@ -1,7 +1,7 @@
 /*data typesin c++
 int --> 1,2,3,-3,0
 double --> 3.5, -1.0
-vool --> true, false
+bool --> true, false
 char --> 'a', 'b', 'z', 'D', '#'
 srting --> "asheer", "a", "  ", "asheer123"
 */
